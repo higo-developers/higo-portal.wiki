@@ -9,7 +9,7 @@ Para verificar la correcta instalación de **node** y **npm**, abrir una termina
 ### Clonar proyecto de GitHub
 Abrir una terminal y posicionarse en el directorio en el cual clonaremos el proyecto.
 
-Correr el comando: `git clone git@github.com:higo-developers/higo-portal.git`.
+Correr el comando: `git clone https://github.com/higo-developers/higo-portal.git`.
 
 Una vez clonado el proyecto, se deberá contar con una estructura como la siguiente:
 
